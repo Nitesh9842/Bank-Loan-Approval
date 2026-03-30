@@ -1,0 +1,10 @@
+Bank Loan Approval Analysis Results
+===================================
+
+Total Applications Processed: 614
+
+Key Insights from the Analysis:
+- The bank approves a majority of the loan applications it receives.
+- Male applicants strongly outnumber female applicants, but gender itself does not dictate loan refusal.
+- The income of most applicants falls in the lower-to-middle bracket, presenting a right-skewed distribution.
+- Credit History is the most critical factor! Solid credit history yields very high approval rates, while poor credit usually guarantees rejection.
